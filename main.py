@@ -1,4 +1,4 @@
-d  # ----------------------------------------- Modules -----------------------------------------------------#
+# ----------------------------------------- Modules -----------------------------------------------------#
 from random import choice, randint, shuffle
 from tkinter import messagebox
 from tkinter import *
